@@ -1,0 +1,15 @@
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\obj\Debug\Lab5.csproj.AssemblyReference.cache
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\obj\Debug\MainWindow.g.cs
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\obj\Debug\App.g.cs
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\obj\Debug\Lab5_MarkupCompile.cache
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\obj\Debug\Lab5_MarkupCompile.lref
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\bin\Debug\Lab5.exe.config
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\bin\Debug\Lab5.exe
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\bin\Debug\Lab5.pdb
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\obj\Debug\MainWindow.baml
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\obj\Debug\Lab5.g.resources
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\obj\Debug\Lab5.Properties.Resources.resources
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\obj\Debug\Lab5.csproj.GenerateResource.cache
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\obj\Debug\Lab5.csproj.CoreCompileInputs.cache
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\obj\Debug\Lab5.exe
+F:\Репозитории\_МТУСИ\SiAOD_5_Semestr\Lab5\Lab5\obj\Debug\Lab5.pdb

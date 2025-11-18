@@ -1,0 +1,57 @@
+﻿<Window x:Class="Lab5.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lab5"
+        mc:Ignorable="d"
+        Title="СиАОД Лабораторная 5" Height="720" Width="1000">
+    
+    <Grid Margin="8">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="3*" />
+            <ColumnDefinition Width="2*" />
+        </Grid.ColumnDefinitions>
+        <Canvas Name="GraphCanvas" Background="WhiteSmoke" Grid.Column="0" Margin="6" />
+
+
+        <StackPanel Grid.Column="1" Margin="6" VerticalAlignment="Top">
+            <TextBlock FontSize="18" FontWeight="Bold" Text="Управление графом" Margin="0,0,0,6"/>
+            <WrapPanel Margin="0,0,0,6">
+                <Button Name="BtnLoad" Width="120" Click="BtnLoad_Click">Загрузить из файла</Button>
+                <Button Name="BtnAddNode" Width="120" Click="BtnAddNode_Click" Margin="6,0,0,0">Добавить вершину</Button>
+                <TextBlock TextWrapping="Wrap" Margin="0,6,0,0">
+                       Формат файла: первая строка — n (число вершин), затем n строк с n чисел (матрица смежности). 0 — нет ребра.
+                </TextBlock>
+            </WrapPanel>
+            <WrapPanel Margin="0,0,8,6">
+                <Button Name="BtnAddEdge" Width="120" Click="BtnAddEdge_Click">Добавить ребро</Button>
+                <Button Name="BtnClear" Width="120" Click="BtnClear_Click" Margin="6,0,0,0">Очистить</Button>
+            </WrapPanel>
+
+
+            <Separator/>
+            <Button Name="BtnKruskal" Click="BtnKruskal_Click">Построить МОД по Краскал</Button>
+            <TextBlock Name="TxtMstInfo" Text="МОД: -" Margin="0,6,0,6" TextWrapping="Wrap"/>
+
+
+            <Separator/>
+            <TextBlock FontSize="16" FontWeight="Bold" Text="Кратчайший путь" Margin="0,6,0,6"/>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,6">
+                <TextBox Name="TbSource" Width="50" />
+                <TextBox Name="TbTarget" Width="50" Margin="6,0,0,0"/>
+                <Button Name="BtnShortest" Click="BtnShortest_Click" Margin="6,0,0,0">Найти</Button>
+            </StackPanel>
+            <TextBlock Name="TxtShortest" Text="Путь: -" TextWrapping="Wrap"/>
+
+
+            <Separator/>
+            <TextBlock FontSize="16" FontWeight="Bold" Text="Тестирование и сложность" Margin="0,6,0,6"/>
+            <Button Click="BtnBenchmark_Click">Проанализировать временную сложность</Button>
+            <DataGrid Name="ResultsGrid" Height="250" Margin="0,6,0,0" AutoGenerateColumns="True"/>
+
+
+
+        </StackPanel>
+    </Grid>
+</Window>
